@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Memoir Starter Map — Intake</title>
+    <meta
+      name="description"
+      content="Tell me about the memory, person or story thread you'd like mapped. Short answers are fine."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="eyebrow">Memoir Starter Map</p>
+        <h1>Intake</h1>
+        <p class="lede">
+          Thank you for ordering a Memoir Starter Map. This is a custom digital
+          deliverable that organizes one memory, person, life period, ancestor
+          or family story thread into a clear starting map you can write from,
+          record from or use with ChatGPT.
+        </p>
+        <p class="lede small">Please answer what you can. Short answers are fine.</p>
+      </header>
+
+      <form id="intake-form" class="form" novalidate>
+        <ol class="questions">
+          <li class="q">
+            <label for="q1">
+              <span class="num">1.</span>
+              What do you want this starter map to focus on?
+            </label>
+            <textarea id="q1" name="q1" rows="2"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q2">
+              <span class="num">2.</span>
+              Is this about you, a family member, an ancestor or a specific event?
+            </label>
+            <textarea id="q2" name="q2" rows="2"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q3">
+              <span class="num">3.</span>
+              What raw material do you already have?
+            </label>
+            <textarea
+              id="q3"
+              name="q3"
+              rows="3"
+              placeholder="Notes, journals, photos, recordings, family stories, documents…"
+            ></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q4">
+              <span class="num">4.</span>
+              Paste or upload any notes, memories, records, photo captions, voice
+              transcripts or rough material.
+            </label>
+            <textarea
+              id="q4"
+              name="q4"
+              rows="8"
+              placeholder="Paste anything here. Don't worry about order or polish."
+            ></textarea>
+            <p class="hint">
+              Have files (photos, audio, documents)? Send them to the email on
+              your order receipt — reference your name so I can match them up.
+            </p>
+          </li>
+
+          <li class="q">
+            <label for="q5">
+              <span class="num">5.</span>
+              Who are the key people involved?
+            </label>
+            <textarea id="q5" name="q5" rows="3"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q6">
+              <span class="num">6.</span>
+              What places are connected to this story?
+            </label>
+            <textarea id="q6" name="q6" rows="2"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q7">
+              <span class="num">7.</span>
+              What time period does this cover?
+            </label>
+            <input id="q7" name="q7" type="text" placeholder="e.g. 1962–1978, or 'my childhood'" />
+          </li>
+
+          <li class="q">
+            <label for="q8">
+              <span class="num">8.</span>
+              What do you already know?
+            </label>
+            <textarea id="q8" name="q8" rows="4"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q9">
+              <span class="num">9.</span>
+              What feels unclear, missing or hard to organize?
+            </label>
+            <textarea id="q9" name="q9" rows="3"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q10">
+              <span class="num">10.</span>
+              What would make this useful to you?
+            </label>
+            <textarea id="q10" name="q10" rows="3"></textarea>
+          </li>
+
+          <li class="q">
+            <label>
+              <span class="num">11.</span>
+              Do you want the final map to lean more toward writing,
+              interviewing, ChatGPT use or family sharing?
+            </label>
+            <div class="choices">
+              <label class="choice">
+                <input type="checkbox" name="q11" value="Writing" />
+                <span>Writing</span>
+              </label>
+              <label class="choice">
+                <input type="checkbox" name="q11" value="Interviewing" />
+                <span>Interviewing</span>
+              </label>
+              <label class="choice">
+                <input type="checkbox" name="q11" value="ChatGPT use" />
+                <span>ChatGPT use</span>
+              </label>
+              <label class="choice">
+                <input type="checkbox" name="q11" value="Family sharing" />
+                <span>Family sharing</span>
+              </label>
+            </div>
+            <input
+              id="q11_other"
+              name="q11_other"
+              type="text"
+              placeholder="Something else? (optional)"
+              class="other"
+            />
+          </li>
+
+          <li class="q">
+            <label for="q12">
+              <span class="num">12.</span>
+              Is there anything sensitive I should avoid, handle carefully or
+              leave out?
+            </label>
+            <textarea id="q12" name="q12" rows="3"></textarea>
+          </li>
+
+          <li class="q">
+            <label for="q13">
+              <span class="num">13.</span>
+              Preferred email for delivery.
+            </label>
+            <input
+              id="q13"
+              name="q13"
+              type="email"
+              required
+              placeholder="you@example.com"
+            />
+          </li>
+
+          <li class="q">
+            <label for="name">
+              <span class="num">★</span>
+              Your name (for the file label)
+            </label>
+            <input id="name" name="name" type="text" required />
+          </li>
+        </ol>
+
+        <div class="actions">
+          <button type="submit" class="submit">Send my intake</button>
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <footer class="foot">
+        <p>You'll hear back within a few days with your Memoir Starter Map.</p>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
